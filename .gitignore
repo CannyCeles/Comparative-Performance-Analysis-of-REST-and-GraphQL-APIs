@@ -4,3 +4,4 @@ Archive
 *.md
 *.py
 scripts
+node_modules
