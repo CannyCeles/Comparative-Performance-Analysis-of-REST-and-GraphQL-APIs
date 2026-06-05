@@ -5,3 +5,4 @@ Archive
 *.py
 scripts
 node_modules
+*.ps1
